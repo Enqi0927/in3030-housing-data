@@ -1,0 +1,6 @@
+Office for National Statistics (2026). House price to workplace-based earnings ratio, 2025 data edition, released 26 March 2026, tables 1a–1c and 5a–5c. https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/ratioofhousepricetoworkplacebasedearningslowerquartileandmedian/current
+
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Regional observations cover England, 2015–2024. Local observations cover 2024. Indices, growth gaps, regional differences and chart offsets are derived fields.
